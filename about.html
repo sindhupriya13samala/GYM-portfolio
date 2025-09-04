@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOGA </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+</head>
+<body>
+    <section class="about_header">
+        <nav>
+           <img src="gym logo.webp">
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="sushmitha.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+       
+
+    </section>
+    <!----campus-------->
+<section class="campus">
+    <h1 text-align="center"> Our Gym In Numbers!!</h1>
+
+    <div class="row">
+        <div class="campus-col"> 
+            <img src="indiamap.jpg">
+            
+                <h3>12 LOCAL OFFICES<br> ACROSS INDIA</h3>
+                
+        </div>
+      
+        <div class="campus-col"> 
+           
+            <img src="profiles.webp">
+            
+                <h3>7600<i class="fa fa-plus"></i> employees</h3>
+            
+        </div>
+        <div class="campus-col"> 
+            <img src="customers.jpg">
+            <h3>1,02,000<i class="fa fa-plus"></i>CUSTOMERS</h3>
+
+        </div>
+
+    </div>
+    </section>
+    <!----------about us content------->
+    <section class="about-us">
+        <div class="row">
+            <div class="about-col">
+             <h1>
+                "Transform strength, mind, body."</h1>
+             <p>
+               
+ We excel at guiding you through a journey that not only builds physical strength but also sharpens mental focus and enhances overall well-being. Our uni
+que approach ensures a complete transformation, making <b>US THE TOP CHOICE</b> for those seeking real, lasting results.
+             </p>
+             <a href="" class="hero-btn red-btn">Explore Now</a>
+            </div>
+          
+                <div class="about-col">
+                      <img src="about.jpg">
+                </div>
+        </div>
+    </section>
+
+    
+
+
+    <section class="footer">
+        <h4>About us</h4>
+        <P>Empowering individuals to achieve their fitness goals <br>through expert training and a supportive community.</P>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-linkedin"></i>
+            
+    
+    
+        </div>
+       
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <!---------javascript for toggle menu------->
+    <script>
+        var navLinks =document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right="0";
+        }
+        function hideMenu(){
+            navLinks.style.right="-200px";
+        }
+    </script>
+    
+</body>
+</html>

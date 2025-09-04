@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOGA </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+</head>
+<body>
+    <section class="blog_header">
+        <nav>
+           <img src="gym logo.webp">
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="sushmitha.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="">PLANS</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+       
+
+    </section>
+    <!------------Blog Page Content---------------->
+    <section class="blog-content">
+        <div class="row">
+            <div class="blog-left">
+                <img src="achievement.avif">
+                <h2>ACHIEVEMENTS OF OUR GYM</h2>
+                <ul>
+                    <li>500+ Happy Members achieving personal fitness goals.</li>
+                    <li>Certified Trainers delivering tailored workout plans.</li>
+                    <li>1,000+ lbs Lost collectively this year by members.</li>
+                    <li>30% Strength Gain average in the first 6 months.</li>
+                    <li>20+ Fitness Events hosted for our gym community.</li>
+                    <li>State-of-the-art Facilities and diverse group classes.</li>
+                
+                
+                </ul>
+                
+               <div class="comment-box">
+
+                <h3>leave a comment</h3>
+                <form class="comment-form">
+                <input type="text" placeholder="Enter your Name">
+                <input type="email" placeholder="Enter your Email">
+                <textarea rows="10" placeholder="your comment"></textarea>
+                <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+ 
+               </form>
+              </div>
+            </div>
+            <div class="blog-right">
+                <h3>PACKAGE ALLOCATION IN DIFFERENT BRANCHES</h3>
+                <div>
+                    <span><B>PACKAGES</B></span> 
+                    
+                    <span><B>AVAILABILITY</B></span>
+                </div>
+                <div>
+                    <span>ELITE</span> 
+                    
+                    <span>ALL BRANCHES</span>
+                </div>
+                
+                <div>
+                    <span>PRO</span> 
+                    
+                    <span>ALL BRANCHES</span>
+                </div>
+                <div>
+                    <span>PLAY</span> 
+                    
+                    <span>36 BRANCHES</span>
+                </div>
+                
+            
+                
+                
+                
+            </div>
+        </div>
+
+    </section>
+    
+
+  
+
+<!-------footer------->
+<section class="footer">
+    <h4>About us</h4>
+    <P>Empowering individuals to achieve their fitness goals <br>through expert training and a supportive community.</P>
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+        
+
+
+    </div>
+   
+</section>
+
+
+
+
+
+
+
+
+
+
+
+    <!---------javascript for toggle menu------->
+    <script>
+        var navLinks =document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right="0";
+        }
+        function hideMenu(){
+            navLinks.style.right="-200px";
+        }
+    </script>
+    
+</body>
+</html>
